@@ -26,7 +26,7 @@ def before_tests():
 				"fy_end_date": f"{year}-12-31",
 				"language": "english",
 				"company_tagline": "Testing",
-				"email": "test@erpnext.com",
+				"email": "test@sibylerp.com",
 				"password": "test",
 				"chart_of_accounts": "Standard",
 			}
